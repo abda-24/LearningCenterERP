@@ -1,0 +1,11 @@
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\bin\Debug\net8.0\DomainLayer.deps.json
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\bin\Debug\net8.0\DomainLayer.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\bin\Debug\net8.0\DomainLayer.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfoInputs.cache
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.AssemblyInfo.cs
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.csproj.CoreCompileInputs.cache
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\refint\DomainLayer.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\DomainLayer.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Core\DomainLayer\obj\Debug\net8.0\ref\DomainLayer.dll

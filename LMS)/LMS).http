@@ -1,0 +1,6 @@
+@LMS__HostAddress = http://localhost:5204
+
+GET {{LMS__HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

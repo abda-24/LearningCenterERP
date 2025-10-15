@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\group.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\branch.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\teachersubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\teachersubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\studentsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\studentsubject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\attendance.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\parent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\reward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\reward.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\exam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\subject.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\grade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\entities\\student\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\entities\\student\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{64C0BA37-B717-4623-B921-5A9B695CCB10}|Core\\Service\\Service.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{64C0BA37-B717-4623-B921-5A9B695CCB10}|Core\\Service\\Service.csproj|solutionrelative:core\\service\\service.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|d:\\project.net\\learning management system\\project\\lms)\\core\\domainlayer\\domainlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{903F3E14-3E07-4F07-ADFF-0D14F27BA513}|Core\\DomainLayer\\DomainLayer.csproj|solutionrelative:core\\domainlayer\\domainlayer.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Room.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Room.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Room.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Room.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T13:56:33.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Group.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Group.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Group.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Group.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Group.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T13:56:00.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Parent.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Parent.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Parent.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Parent.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Parent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:37:18.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Exam.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Exam.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Exam.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Exam.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Exam.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:36:07.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Branch.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Branch.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Branch.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Branch.cs*",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Branch.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:35:04.383Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Subject.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Subject.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Subject.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Subject.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Subject.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:33:55.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TeacherSubject.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\TeacherSubject.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\TeacherSubject.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\TeacherSubject.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\TeacherSubject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:32:13.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentSubject.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\StudentSubject.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\StudentSubject.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\StudentSubject.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\StudentSubject.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:31:18.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reward.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Reward.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Reward.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Reward.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Reward.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:30:23.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Payment.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Payment.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Payment.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:29:54.815Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Attendance.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Attendance.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Attendance.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Attendance.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Attendance.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:27:26.021Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Grade.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Grade.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Grade.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Grade.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Grade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:26:17.694Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\BaseEntity.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\BaseEntity.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:24:13.032Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Teacher.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Teacher.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Teacher.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Teacher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:23:52.974Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Student.cs",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\Entities\\Student\\Student.cs",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\Entities\\Student\\Student.cs",
+              "RelativeToolTip": "Core\\DomainLayer\\Entities\\Student\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-15T12:20:58.236Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DomainLayer.csproj",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\DomainLayer.csproj",
+              "RelativeDocumentMoniker": "Core\\DomainLayer\\DomainLayer.csproj",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\DomainLayer\\DomainLayer.csproj",
+              "RelativeToolTip": "Core\\DomainLayer\\DomainLayer.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T17:13:23.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Service.csproj",
+              "DocumentMoniker": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\Service\\Service.csproj",
+              "RelativeDocumentMoniker": "Core\\Service\\Service.csproj",
+              "ToolTip": "D:\\Project.Net\\Learning Management System\\Project\\LMS)\\Core\\Service\\Service.csproj",
+              "RelativeToolTip": "Core\\Service\\Service.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-09T17:00:21.195Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

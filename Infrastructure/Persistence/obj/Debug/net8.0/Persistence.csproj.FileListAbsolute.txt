@@ -1,0 +1,21 @@
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Persistence.deps.json
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Persistence.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Persistence.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\DomainLayer.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Service Abstraction.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Service.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Shared.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Service.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\DomainLayer.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Service Abstraction.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\bin\Debug\net8.0\Shared.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.csproj.AssemblyReference.cache
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.GeneratedMSBuildEditorConfig.editorconfig
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.AssemblyInfoInputs.cache
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.AssemblyInfo.cs
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.csproj.CoreCompileInputs.cache
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persiste.61C28332.Up2Date
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\refint\Persistence.dll
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\Persistence.pdb
+D:\Project.Net\Learning Management System\Project\LMS)\Infrastructure\Persistence\obj\Debug\net8.0\ref\Persistence.dll
